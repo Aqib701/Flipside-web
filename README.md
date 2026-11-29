@@ -1,6 +1,6 @@
 # Flipside: Puzzle Platformer
 
-A black and white puzzle platformer. Flip the world upside down to get past walls, pits, spikes, slimes and saw blades. Collect every coin to unlock the exit door in each of the 29 levels.
+A black and white puzzle platformer. Flip the world upside down to get past walls, pits, spikes, slimes and saw blades. Collect every coin to unlock the exit door in each of the 50 levels.
 
 **Play it in your browser:** https://aqib701.github.io/Flipside-web/
 
